@@ -1,0 +1,132 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.wrapper-section {
+    width: 100%;
+    max-width: 1600px;
+    height: auto;
+    background-color: rgb(252, 253, 253);
+}
+
+.logo-box {
+    margin-left: 30px;
+}
+
+.layout-flex {
+    display: flex;
+    max-width: 1285px;
+    margin-left: 30px;
+    width: 100%;
+    background: #8B2D2D;
+}
+
+
+.info-panel {
+    flex: 1;
+    padding: 100px;
+    justify-content: center;
+    margin-top: 90px;
+}
+
+.info-panel h1 {
+    font-size: 60px;
+    color: rgb(245, 240, 240);
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.info-panel p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 450px;
+}
+
+.info-panel p input[type="checkbox"] {
+    margin-left: 20%;
+}
+
+.info-panel p strong {
+    font-size: 18px;
+}
+
+.info-panel p strong input[type="checkbox"] {
+    margin-left: 45%;
+}
+
+
+.form-panel {
+    justify-items: center;
+    width: 50%;
+}
+
+form {
+    margin-top: 50px;
+    display: grid;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    padding: 12px;
+    width: 100%;
+    margin-bottom: 20px;
+    border: 2px solid #fff;
+    background: transparent;
+    color: #fff;
+    font-size: 16px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #ddd;
+}
+
+label {
+    font-weight: bolder;
+    margin-bottom: 8px;
+    font-size: 25px;
+    display: block;
+}
+
+.award-item {
+    margin-top: 10px;
+    color: white;
+}
+
+.award-item input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.alt-check {
+    margin-left: 50px;
+    /* adjust spacing as you like */
+}
+
+.form-panel p {
+    color: white;
+    font-size: small;
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+}
+
+.submit-btn {
+    background: #fff;
+    color: #8D8787;
+    width: 87%;
+    font-size: 25px;
+    padding: 14px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.submit-btn:hover {
+    background: rgb(116, 105, 105);
+}
+
