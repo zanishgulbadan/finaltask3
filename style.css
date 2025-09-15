@@ -1,0 +1,258 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.main-box {
+    width: 100%;
+    max-width: 1400px;
+    background-color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+/* White triangle bottom-right */
+.main-box::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-left: 100px solid transparent;
+    border-bottom: 100px solid white;
+}
+
+.brand-logo {
+    margin-left: 10px;
+}
+
+.section-body {
+    display: flex;
+    max-width: 100%;
+    margin-left: 10px;
+    background: #8b2d2d;
+}
+
+/* Left Section */
+.info-side {
+    flex: 1;
+    width: 50%;
+    padding: 100px;
+    margin-top: 90px;
+}
+
+.info-side h1 {
+    font-size: 80px;
+    color: rgb(245, 240, 240);
+    font-weight: bolder;
+    margin-bottom: 4px;
+    margin-top: 50px;
+}
+
+.info-side p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+    max-width: 450px;
+    color: black;
+    font-weight: 500;
+}
+
+.info-side p strong {
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 450px;
+    color: black;
+    font-weight: 700;
+}
+
+/* Default checkbox style */
+.small-plus {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #fff;
+    background: #fff;
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    border-radius: 3px;
+}
+
+.small-plus::after {
+    content: "+";
+    position: absolute;
+    top: 48%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 14px;
+    font-weight: bold;
+    color: gray;
+}
+
+/* Custom for first checkbox */
+.first-plus {
+    margin-left: 120px;
+    border-color: white;
+}
+
+/* Custom for second checkbox */
+.second-plus {
+    margin-left: 180px;
+    border-color: white;
+}
+
+/* Right Section */
+.form-side {
+    justify-items: center;
+    width: 70%;
+}
+
+form {
+    margin-top: 50px;
+    display: grid;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    padding: 12px;
+    width: 100%;
+    margin-bottom: 20px;
+    border: 2px solid #fff;
+    background: transparent;
+    color: #fff;
+    font-size: 16px;
+    height: 70px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: white;
+}
+
+label {
+    font-weight: bolder;
+    margin-bottom: 8px;
+    font-size: 25px;
+    display: block;
+    color: black;
+    font-weight: 900;
+}
+
+.form-side p {
+    color: white;
+    font-size: small;
+    margin-bottom: 25px;
+}
+
+.award-box {
+    margin-top: 10px;
+    color: white;
+}
+
+.award-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.award-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.award-right {
+    display: flex;
+    align-items: center;
+    transform: translate(-200px, 10px);
+    margin-bottom: 10px;
+}
+
+/* Left checkbox - ✔ tick */
+.check-mark {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #fff;
+    background: transparent;
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    border-radius: 3px;
+}
+
+.check-mark:checked::after {
+    content: "✔";
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Right checkbox - white + always visible */
+.fixed-plus {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #fff;
+    background: #fff;
+    cursor: default;
+    display: inline-block;
+    position: relative;
+    border-radius: 3px;
+}
+
+.fixed-plus::after {
+    content: "+";
+    position: absolute;
+    top: 48%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 14px;
+    font-weight: bold;
+    color: gray;
+}
+
+textarea {
+    width: 100%;
+    min-height: 100px;
+    max-height: 100px;
+    resize: none;
+    padding: 10px;
+    font-size: 14px;
+    border: 2px solid white;
+    border-radius: 0;
+    box-sizing: border-box;
+}
+
+.final-btn {
+    background: white;
+    color: #8d8787;
+    width: 87%;
+    font-size: 25px;
+    padding: 14px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.final-btn:hover {
+    background: rgb(112, 37, 37);
+    color: #fff;
+}

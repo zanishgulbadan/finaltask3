@@ -5,283 +5,117 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Submission Form</title>
-  <style>
-    * {
-      font-family: Arial, Helvetica, sans-serif;
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    .main-container {
-      width: 100%;
-      max-width: 1400px;
-      background-color: white;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .main-container::before {
-      content: "";
-      position: absolute;
-      bottom: 0;
-      right: 0;
-      width: 0;
-      height: 0;
-      border-left: 100px solid transparent;
-      border-bottom: 100px solid white;
-    }
-
-    .logo-box {
-      margin-left: 10px;
-    }
-
-    .content-flex {
-      display: flex;
-      max-width: 100%;
-      margin-left: 10px;
-      background: #8b2d2d;
-    }
-
-    .left-section {
-      flex: 1;
-      width: 50%;
-      padding: 100px;
-      margin-top: 90px;
-    }
-
-    .left-section h1 {
-      font-size: 80px;
-      color: rgb(245, 240, 240);
-      font-weight: bolder;
-      margin-bottom: 4px;
-      margin-top: 50px;
-    }
-
-    .left-section p {
-      font-size: 16px;
-      line-height: 1.6;
-      margin-bottom: 20px;
-      max-width: 450px;
-      color: black;
-      font-weight: 500;
-    }
-
-    .left-section p button {
-      margin-left: 20%;
-      width: 14px;
-      height: 14px;
-    }
-
-    .left-section p strong {
-      font-size: 20px;
-      font-weight: 1000;
-    }
-
-    .left-section p strong button {
-      margin-left: 30%;
-      width: 14px;
-      height: 14px;
-    }
-
-    .right-section {
-      justify-items: center;
-      width: 70%;
-    }
-
-    form {
-      margin-top: 50px;
-      display: grid;
-    }
-
-    input[type="text"],
-    input[type="email"],
-    textarea {
-      padding: 12px;
-      width: 100%;
-      margin-bottom: 20px;
-      border: 2px solid #fff;
-      background: transparent;
-      color: #fff;
-      font-size: 16px;
-      height: 70px;
-    }
-
-    input::placeholder,
-    textarea::placeholder {
-      color: white;
-    }
-
-    label {
-      font-weight: bolder;
-      margin-bottom: 8px;
-      font-size: 25px;
-      display: block;
-      color: black;
-      font-weight: 900;
-    }
-
-    .award-item {
-      margin-top: 10px;
-      color: white;
-    }
-
-    .upper-div {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 10px;
-    }
-
-    .left-box {
-      font-size: 16px;
-    }
-
-    .right-box {
-      margin-right: 190px;
-      
-    }
-
-    textarea {
-      resize: none;
-      height: 100px;
-      width: 100%;
-    }
-
-    .right-section p {
-      color: white;
-      font-size: small;
-      margin-bottom: 25px;
-    }
-
-    .submit-btn {
-      background: white;
-      color: #8d8787;
-      width: 87%;
-      font-size: 25px;
-      padding: 14px;
-      border: none;
-      cursor: pointer;
-      font-weight: bold;
-      
-
-    .submit-btn:hover {
-      background: rgb(112, 37, 37);
-      color: #fff;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <section class="main-container">
-    <div class="logo-box">
-      <img src="logo.png" width="90px" alt="logo">
-    </div>
-    <div class="content-flex">
-      <div class="left-section">
+  <section class="main-box">
+    <div class="brand-logo"> <img src="logo.png" width="90px" alt="logo"> </div>
+    <div class="section-body">
+      <div class="info-side">
         <h1>Submission</h1>
         <p>
           All details of submissions will be kept strictly private and <br>
           confidential by Mailman and will not be used for any purpose <br>
           other than judging Red Card 2018 winners.
-          <button></button>
+          <input type="checkbox" class="small-plus first-plus">
         </p>
+
         <p>
-          <strong>Applications will close on the <br> 15th December 2017
-            <button></button>
+          <strong>Applications will close on the <br>
+            15th December 2017
+            <input type="checkbox" class="small-plus second-plus">
           </strong>
         </p>
       </div>
 
-      <div class="right-section">
+      <div class="form-side">
         <form action="Enrollment">
           <input type="text" placeholder="Name" required>
           <input type="email" placeholder="Email Address" required>
           <input type="text" placeholder="Organisation" required>
-
           <label>Which Award</label>
           <p>(please tick and provide detail for all of the awards you would like to be nominated for)</p>
 
-          
-          <div class="award-item">
-            <div class="upper-div">
-              <div class="left-box">
-                <input type="checkbox"> Best Livestream
+
+          <div class="award-box">
+            <div class="award-top">
+              <div class="award-left">
+                <input type="checkbox" class="check-mark"> Best Livestream
               </div>
-              <div class="right-box">
-                <input type="checkbox">
+              <div class="award-right">
+                <input type="checkbox" class="fixed-plus">
               </div>
             </div>
-            <div class="lower-div">
+            <div class="award-bottom">
               <textarea placeholder="Description & Results (max. 150 words)"></textarea>
             </div>
           </div>
 
-          
-          <div class="award-item">
-            <div class="upper-div">
-              <div class="left-box">
-                <input type="checkbox"> Best Tour Campaign
+
+          <div class="award-box">
+            <div class="award-top">
+              <div class="award-left">
+                <input type="checkbox" class="check-mark"> Best Tour Campaign
               </div>
-              <div class="right-box">
-                <input type="checkbox">
+              <div class="award-right">
+                <input type="checkbox" class="fixed-plus">
               </div>
             </div>
-            <div class="lower-div">
+            <div class="award-bottom">
               <textarea placeholder="Description & Results (max. 150 words)"></textarea>
             </div>
           </div>
 
-          
-          <div class="award-item">
-            <div class="upper-div">
-              <div class="left-box">
-                <input type="checkbox"> Best Sponsor Activation
+
+          <div class="award-box">
+            <div class="award-top">
+              <div class="award-left">
+                <input type="checkbox" class="check-mark"> Best Sponsor Activation
               </div>
-              <div class="right-box">
-                <input type="checkbox">
+              <div class="award-right">
+                <input type="checkbox" class="fixed-plus">
               </div>
             </div>
-            <div class="lower-div">
+            <div class="award-bottom">
               <textarea placeholder="Description & Results (max. 150 words)"></textarea>
             </div>
           </div>
 
-       
-          <div class="award-item">
-            <div class="upper-div">
-              <div class="left-box">
-                <input type="checkbox"> Best Use of Technology
+
+          <div class="award-box">
+            <div class="award-top">
+              <div class="award-left">
+                <input type="checkbox" class="check-mark"> Best Use of Technology
               </div>
-              <div class="right-box">
-                <input type="checkbox">
+              <div class="award-right">
+                <input type="checkbox" class="fixed-plus">
               </div>
             </div>
-            <div class="lower-div">
+            <div class="award-bottom">
               <textarea placeholder="Description & Results (max. 150 words)"></textarea>
             </div>
           </div>
 
-          
-          <div class="award-item">
-            <div class="upper-div">
-              <div class="left-box">
-                <input type="checkbox"> Best Online Campaign
+
+          <div class="award-box">
+            <div class="award-top">
+              <div class="award-left">
+                <input type="checkbox" class="check-mark"> Best Online Campaign
               </div>
-              <div class="right-box">
-                <input type="checkbox">
+              <div class="award-right">
+                <input type="checkbox" class="fixed-plus">
               </div>
             </div>
-            <div class="lower-div">
+            <div class="award-bottom">
               <textarea placeholder="Description & Results (max. 150 words)"></textarea>
             </div>
           </div>
 
-          <button type="submit" class="submit-btn">✔ Submission Successful</button>
+          <button type="submit" class="final-btn">✔ Submission Successful</button>
         </form>
       </div>
     </div>
   </section>
 </body>
-
 </html>
